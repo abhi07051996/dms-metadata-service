@@ -1,0 +1,7 @@
+FROM python:3.11-slim
+WORKDIR /app
+COPY Requirements.txt .
+RUN pip install --no-cache-dir -r Requirements.txt
+COPY app.py .
+EXPOSE 5002
+CMD ["python", "app.py"]
